@@ -1,0 +1,35 @@
+{
+    "params": {
+        "long": false,
+        "short": true,
+        "dynamic": false,
+        "is_pct": true,
+        "pct": 0.01,
+        "ticks": 4,
+        "profit_ratio": 0.02,
+        "loss_ratio": 0.01,
+        "volume_threshold": 10,
+        "period": 30,
+        "last_trade_hour": 10,
+        "last_trade_minute": 30,
+        "close_position_hour": 13,
+        "close_position_minute": 0,
+        "cash": 100000
+    },
+    "items": {
+        "stock": [
+            {
+                "code": "3550",
+                "calculation": ["price_volume"],
+                "params": {
+                    "$ref": "#/params"
+                }
+            }
+        ],
+        "index": [],
+        "future": [
+
+        ],
+        "option": []
+    }
+}
